@@ -124,8 +124,6 @@ I started from the *Windows Server Administration – End to End Lab* (L2 Series
 
 ## What I learned
 
-> *Draft. Edit this into your own words.*
-
 - **Check one layer at a time instead of guessing.** Almost every fix came from asking "does this step work?" before moving to the next one. The black wallpaper looked like a Group Policy problem, but the policy was fine; the file name was wrong.
 - **Configuring something isn't the same as proving it works.** The server said permissions were set, but I only *knew* least privilege worked when Mary got "Access Denied."
 - **Read the error message.** Most of my PowerShell errors named the exact word that was wrong, such as a missing hyphen, a zero instead of the letter O, or a missing comma.
